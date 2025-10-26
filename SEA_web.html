@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEA - Serveis Especials en Altura</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+  }
+  h1, h2 { font-family: 'Montserrat', sans-serif; margin: 0; }
+  .section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+  }
+  .overlay {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+  }
+  .content {
+    position: relative; z-index: 2;
+    max-width: 800px; padding: 20px;
+  }
+  .btn {
+    display: inline-block;
+    background: #003366;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn:hover { background: #0055aa; }
+  #inicio { background-image: url('IMG_8653.jpeg'); }
+  #canalones { background-image: url('IMG_8693.jpeg'); }
+  #tejados { background-image: url('IMG_8665.jpeg'); }
+</style>
+</head>
+<body>
+<section id="inicio" class="section">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>SEA – Serveis Especials en Altura</h1>
+    <p>Mantenimiento, limpieza y trabajos técnicos en altura en toda Catalunya.</p>
+    <a href="#contacto" class="btn">Solicita presupuesto</a>
+  </div>
+</section>
+<section id="canalones" class="section">
+  <div class="overlay"></div>
+  <div class="content">
+    <h2>Limpieza de canalones</h2>
+    <p>Evita atascos y filtraciones. Mantenemos tus canalones limpios y seguros todo el año.</p>
+    <a href="#contacto" class="btn">Más información</a>
+  </div>
+</section>
+<section id="tejados" class="section">
+  <div class="overlay"></div>
+  <div class="content">
+    <h2>Mantenimiento de tejados y fachadas</h2>
+    <p>Trabajos verticales seguros, eficientes y sin necesidad de andamios.</p>
+    <a href="#contacto" class="btn">Contáctanos</a>
+  </div>
+</section>
+<section id="contacto" class="section" style="height:auto; background:#003366; padding:80px 20px;">
+  <div class="content">
+    <h2>Contacto</h2>
+    <p>¿Necesitas un servicio de limpieza técnica o mantenimiento en altura? En SEA te asesoramos sin compromiso.</p>
+    <form action="#" method="post" style="max-width:600px; margin:40px auto; text-align:left;">
+      <label>Nombre</label><br>
+      <input type="text" name="nombre" required style="width:100%; padding:10px; margin:8px 0; border:none; border-radius:4px;"><br>
+      <label>Correo electrónico</label><br>
+      <input type="email" name="email" required style="width:100%; padding:10px; margin:8px 0; border:none; border-radius:4px;"><br>
+      <label>Mensaje</label><br>
+      <textarea name="mensaje" rows="5" required style="width:100%; padding:10px; margin:8px 0; border:none; border-radius:4px;"></textarea><br>
+      <button type="submit" class="btn" style="background:#0055aa;">Enviar mensaje</button>
+    </form>
+    <h3>Zona de servicio</h3>
+    <p>Trabajamos en toda Catalunya: Barcelona, Girona, Lleida y Tarragona.</p>
+    <div style="margin-top:40px;">
+      <iframe src="https://www.google.com/maps/d/embed?mid=1WnEJgk6dU4MWrEJ7FqBbT8GLYh7tUdM&ehbc=2E312F" width="100%" height="400" style="border:0; border-radius:10px;" allowfullscreen></iframe>
+    </div>
+    <p style="margin-top:40px; font-size:14px; color:#ccc;">© 2025 SEA – Serveis Especials en Altura | Mantenimientos y limpiezas técnicas en altura</p>
+  </div>
+</section>
+</body>
+</html>
